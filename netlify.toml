@@ -1,0 +1,3 @@
+[build]
+  command = "node seo-deploy.mjs"
+  publish = "dist"
